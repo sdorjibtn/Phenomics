@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite it as below."
+title: "Phenomics: UAV LiDAR and Sentinel-2 integration for crop trait prediction in R"
+type: software
+authors:
+  - family-names: Dorji
+    given-names: Sangay
+    orcid: "https://orcid.org/0000-0002-8244-6828"
+repository-code: "https://github.com/sdorjibtn/Phenomics"
+keywords:
+  - phenomics
+  - UAV LiDAR
+  - Sentinel-2
+  - random forest
+  - precision agriculture
+  - remote sensing
+  - R
